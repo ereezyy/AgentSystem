@@ -162,7 +162,7 @@ copy_files() {
     fi
     
     # Copy Pi5 specific files
-    cp "${PACKAGE_DIR}/.env.pi5" ${INSTALL_DIR}/.env.template
+    cp "${PACKAGE_DIR}/.env.pi5.example" ${INSTALL_DIR}/.env.template
     cp "${PACKAGE_DIR}/pi5_requirements.txt" ${INSTALL_DIR}/
     cp "${PACKAGE_DIR}/pi5_health_check.py" ${INSTALL_DIR}/
     cp "${PACKAGE_DIR}/agentsystem-pi5-worker.service" /etc/systemd/system/

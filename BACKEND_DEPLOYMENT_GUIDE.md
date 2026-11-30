@@ -36,7 +36,7 @@ This guide provides comprehensive instructions for deploying the full Python Age
 cd pi5_deployment_package
 
 # 2. Create environment file
-cp .env.example .env.production
+cp .env.production.example .env.production
 
 # 3. Configure essential variables
 nano .env.production
@@ -242,7 +242,7 @@ sudo chmod +x /usr/local/bin/docker-compose
 # 4. Deploy application
 git clone YOUR_REPO
 cd agentsystem/pi5_deployment_package
-cp .env.example .env.production
+cp .env.production.example .env.production
 # Edit .env.production with your settings
 docker-compose up -d
 ```

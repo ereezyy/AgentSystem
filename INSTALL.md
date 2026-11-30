@@ -261,7 +261,7 @@ sudo mkdir -p /tmp/agentsystem
 
 # Copy AgentSystem files
 sudo cp -r AgentSystem/* /opt/agentsystem/
-sudo cp .env.pi5 /opt/agentsystem/.env.template
+sudo cp .env.pi5.example /opt/agentsystem/.env.template
 sudo cp pi5_requirements.txt /opt/agentsystem/
 sudo cp pi5_health_check.py /opt/agentsystem/
 ```
@@ -983,7 +983,7 @@ sudo crontab -e
 - **Quick Start Guide**: [`QUICKSTART.md`](QUICKSTART.md) for experienced users
 - **File Transfer Guide**: [`TRANSFER.md`](TRANSFER.md) for detailed transfer methods
 - **Health Monitoring**: Use [`pi5_health_check.py`](pi5_health_check.py) for system monitoring
-- **Configuration Reference**: See [`.env.pi5`](.env.pi5) for all available settings
+- **Configuration Reference**: See [`.env.pi5.example`](.env.pi5.example) for all available settings
 
 ---
 
