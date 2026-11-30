@@ -152,7 +152,7 @@ sudo mkdir -p /opt/agentsystem/{data,logs,models}
 
 # Copy files
 sudo cp -r AgentSystem/* /opt/agentsystem/
-sudo cp .env.pi5 /opt/agentsystem/.env.template
+sudo cp .env.pi5.example /opt/agentsystem/.env.template
 sudo cp pi5_requirements.txt pi5_health_check.py /opt/agentsystem/
 
 # Python environment
