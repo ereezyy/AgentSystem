@@ -25,7 +25,7 @@ pi5_deployment_package/
 ├── INSTALL.md
 ├── QUICKSTART.md
 ├── TRANSFER.md (this file)
-├── .env.pi5
+├── .env.pi5.example
 ├── pi5_requirements.txt
 ├── pi5_health_check.py
 ├── agentsystem-pi5-worker.service
@@ -570,7 +570,7 @@ REQUIRED_FILES=(
     "INSTALL.md"
     "QUICKSTART.md"
     "TRANSFER.md"
-    ".env.pi5"
+    ".env.pi5.example"
     "pi5_requirements.txt"
     "pi5_health_check.py"
     "agentsystem-pi5-worker.service"

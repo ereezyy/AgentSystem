@@ -184,6 +184,8 @@ AgentSystem/
 ├── docs/                    # Additional documentation (Installation Guide, etc.)
 ├── tests/                   # Test suite for unit and integration tests
 ├── .env.example             # Example environment variables file
+├── .env.production.example  # Production/docker example env file
+├── .env.pi5.example         # Raspberry Pi 5 worker example env file
 ├── .gitignore               # Git ignore rules
 ├── README.md                # This documentation file
 ├── requirements-prod.txt    # Production Python dependencies
